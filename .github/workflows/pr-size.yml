@@ -17,7 +17,7 @@ concurrency:
 jobs:
   prepare-config:
     name: Prepare PR size config
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     outputs:
       labels_json: ${{ steps.config.outputs.labels_json }}
     steps:
@@ -65,7 +65,7 @@ jobs:
     name: Sync PR size label definitions
     needs: prepare-config
     if: github.event_name != 'pull_request_target'
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     permissions:
       contents: read
       issues: write
@@ -122,7 +122,7 @@ jobs:
     name: Label PR size
     needs: prepare-config
     if: github.event_name == 'pull_request_target'
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     permissions:
       contents: read
       issues: read
