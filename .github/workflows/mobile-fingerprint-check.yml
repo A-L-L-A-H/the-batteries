@@ -31,7 +31,7 @@ jobs:
   fingerprint:
     name: Native fingerprint diff
     if: github.event.action != 'edited' || github.event.changes.base
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     permissions:
       contents: read
     env:
