@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   stale:
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     permissions:
       actions: write
       issues: write
