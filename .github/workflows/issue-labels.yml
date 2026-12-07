@@ -14,7 +14,7 @@ permissions: {}
 jobs:
   sync:
     name: Sync issue labels
-    runs-on: [self-hosted, linux, x64, default]
+    runs-on: [self-hosted, Linux, X64, default]
     permissions:
       issues: write
     steps:
